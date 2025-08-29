@@ -1,0 +1,13 @@
+# Fill in your details and your solved final SQL query here
+student:
+  name: "Your Real Name"
+  reg-no: "REGXXXXXXXX"
+  regNo: "REGXXXXXXXX"   # both styles supported; code uses regNo
+  email: "your.email@example.com"
+  final-query: ""        # paste your final SQL between quotes
+
+# Spring logging tweaks
+logging:
+  level:
+    root: INFO
+    com.bfhl.qualifier: DEBUG
